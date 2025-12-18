@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">android_z-mart</string>
+    <string name="product_image_desc">Product image</string>
+    <string name="favorite_button_desc">Add to favorites</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna utama sesuai permintaan -->
+    <color name="primary_color">#0d9488</color>      <!-- Teal -->
+    <color name="secondary_color">#64748b</color>    <!-- Cool gray -->
+    <color name="hover_color">#0f766e</color>        <!-- Darker teal -->
+    <color name="navbar_color">#134e4a</color>       <!-- Dark teal -->
+    <color name="navbar_hover">#115e59</color>       <!-- Medium teal -->
+    <color name="text_light">#f0fdfa</color>         <!-- Light teal -->
+    <color name="accent_color">#f97316</color>       <!-- Orange accent -->
+
+    <!-- Variasi tambahan untuk konsistensi -->
+    <color name="primary_color_light">#5eead4</color>
+    <color name="primary_color_dark">#042f2e</color>
+</resources>
